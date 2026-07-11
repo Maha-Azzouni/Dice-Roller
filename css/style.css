@@ -1,0 +1,47 @@
+.header{
+    padding: 10px;
+    text-align: center;
+    font-size: 3em;
+    font-weight: bold;
+}
+.container{
+    text-align: center;
+}
+
+#numDiceLabel{
+    font-size: 1.5em;
+    padding: 10px;
+}
+#numDice{
+    width: 150px;
+    padding: 4px;
+    text-align: center;
+    font-size: 1.5em;
+}   
+#rollButton{
+    padding: 4px;
+    font-size: 1.5em;
+    border-radius: 8px;
+}
+/* النتيجة بالنص */
+#result {
+    margin-top: 30px;
+    font-size: 2em;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* الصور بالنص */
+#diceImage {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; /* إذا كان هناك أكثر من صورة */
+    gap: 15px;       /* مسافة بين الصور */
+}
+
+#diceImage img {
+    width: 100px;
+    height: 100px;
+}
