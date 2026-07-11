@@ -39,13 +39,3 @@ Dice-Roller/
 3. Open `index.html` in your browser.
 4. Enter the number of dice.
 5. Click **Roll Dice** to generate random results.
-
-## 📸 Preview
-
-The application displays:
-- The values of the rolled dice.
-- Images representing each die.
-
-## 📄 License
-
-This project is for learning and educational purposes.
